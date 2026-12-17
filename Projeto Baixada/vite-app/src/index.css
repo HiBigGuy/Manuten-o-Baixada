@@ -1,0 +1,116 @@
+.menuLateral {
+    width: 250px;
+    background-color: #182F38;
+    color: #fff;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    overflow-y: auto;
+}
+
+.menuLateralTopo {
+    background-color: #182F38;
+    padding: 10px;
+    border-bottom: 5px solid #1C3941;
+    display: flex;
+    align-items: center;
+}
+
+.menu ul li {
+    list-style: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.menu ul li:hover {
+    background-color: #1B5055;
+}
+
+.menu ul li a {
+    color: #E3FFFA;
+    text-decoration: none;
+    display: block;
+}
+
+.menuLateralLogo {
+    width: 60px;
+    height: 60px;
+    margin-right: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.menuLateralLogo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+}
+
+.menuLateralTituloH1 {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 17px;
+    margin: 0;
+    color: #FCFAFC;
+    text-align: left;
+    font-weight: bold;
+}
+
+.menuLateralTituloH3 {
+    font-size: 14px;
+    margin: 2px 0px 0px;
+    color: #b2ccd1;
+    text-align: left;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+
+}
+
+.menuLateralMeio p {
+    font-size: 12px;
+    margin: 0px 0px 8px;
+    padding: 0px 12px;
+    font: bold;
+    color: #a7c2c8;
+    text-align: left;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: var(--text-xs), 1rem;
+    line-height: var(--tw-leading, var(--text-xs--line-height));
+}
+
+.menuLateralMeio {
+    padding: 12px 24px 12px 0;
+}
+
+.menuLateralMeio Div {
+    display: grid;
+    align-items: left;
+    padding: 0px 12px;
+}
+
+.menuLateralMeio button {
+    background-color: #182F38;
+    font-size: 14px;
+    color: #e3fffa;
+    text-align: left;
+    margin: 0px 0px 0px 4px;
+    padding: 12px 0 12px;
+    border: none;
+    
+
+}
+.menuLateralMeio button:hover {
+    background-color: #1b50558f;
+    color: #e3fffa;
+}
+
+.menuLateralMeio button:focus {
+    background-color: #1B5055;
+    outline: 2px solid #2563eb;
+    outline-offset: 2px;
+    border-color: #2563eb;
+}
