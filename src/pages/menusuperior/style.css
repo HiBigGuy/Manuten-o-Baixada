@@ -1,0 +1,56 @@
+img {
+    width: 13px;
+    height: 13px;
+}
+.menuSuperior {
+    background-color: #f0f0f0;
+    width: 100%;
+    min-height: 72px;
+    display: flex;
+    justify-content: space-between;
+}
+.menuSuperiorEsquerda {
+    align-content: center;
+    width: 50%;
+    min-height: 72px;
+}
+.menuSuperiorDireita {
+    align-items: center;
+    width: 50%;
+    min-height: 72px;
+    display: flex;
+    margin-right: 10px;
+    max-width: 435px;
+    justify-content: space-evenly;
+    
+}
+
+.superintendencia-container select{
+    background-color: #d6f1ec;
+    padding: 0px 10px;
+    min-height: 2rem;
+    height: 48px;
+    align-content: center;
+    width: 138px;
+    border-radius: 15%;
+    text-align: center;
+    border: none;
+    font-size: 1.1rem;
+    
+}
+
+.corTemplate, .notificações, .perfil {
+    width: 44px;
+    height: 44px;
+    align-items: center;
+    background: none;
+    border: none;
+    border-radius: 20%;
+} 
+.corTemplate:hover, .notificações:hover, .perfil:hover {
+    background-color: #d6f1ec;
+} 
+.corTemplate img, .notificações img, .perfil img {
+    height: 100%;
+    width: 100%;
+} 

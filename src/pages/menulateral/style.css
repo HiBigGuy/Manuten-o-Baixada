@@ -9,6 +9,7 @@
 
 body {
   font-family: 'Inter', sans-serif;
+  z-index: 19;
 }
 
 .menuLateral {
