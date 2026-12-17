@@ -1,4 +1,15 @@
 import potato from './src/potato.svg'
+import estatisticas from './src/estatisticas.svg'
+import OS from './src/OS.svg'
+import solicitacao from './src/solicitacao.svg'
+import produtividade from './src/produtividade.svg'
+import equipamentos from './src/equipamento.svg'
+import escala from './src/escala.svg'
+import administracao from './src/administracao.svg'
+import estoque from './src/estoque.svg'
+import relatorio from './src/relatorio.svg'
+
+
 import './style.css'
 
 function NavegadorLateral() {
@@ -15,24 +26,60 @@ function NavegadorLateral() {
         </div>
 
         <section className="menuLateralMeio">
-            <div>
+            <div className="menuLateralCategoriaContainer">
                 <p className="menuLateralCategoria1">Principal</p>
-                <button className="menuLateralCategoria1Button1">Dashboard</button>
-                <button className="menuLateralCategoria1Button2">Ordens de Serviço</button>
-                <button className="menuLateralCategoria1Button3">Solicitações</button>
-                <button className="menuLateralCategoria1Button4">Preventiva</button>
+                <div className="menuLateralButtonContainer">
+                <button className="menuLateralCategoria1Button1">
+                    <img className="menuLateralButtonImg" src={estatisticas} />
+                    Dashboard</button>
+                </div>
+            
+                <div className="menuLateralButtonContainer">
+                <button className="menuLateralCategoria1Button2">
+                    <img className="menuLateralButtonImg" src={OS} />
+                    Ordens de Serviço</button>
+                </div>
+                <div className="menuLateralButtonContainer">
+                <button className="menuLateralCategoria1Button3">
+                    <img className="menuLateralButtonImg" src={solicitacao} />
+                    Solicitações</button>
+                </div>
+                <div className="menuLateralButtonContainer">
+                <button className="menuLateralCategoria1Button4">
+                    <img className="menuLateralButtonImg" src={produtividade} />
+                    Preventiva</button>
+                </div>
             </div>
-            <div>
+            <div className="menuLateralCategoriaContainer">
                 <p className="menuLateralCategoria2">Recursos</p>
-                <button className="menuLateralCategoria2Button1">Equipamentos</button>
-                <button className="menuLateralCategoria2Button2">Equipes e Escala</button>
-                <button className="menuLateralCategoria2Button3">Estoque</button>
-
+                <div className="menuLateralButtonContainer">
+                <button className="menuLateralCategoria2Button1">
+                    <img className="menuLateralButtonImg" src={equipamentos} />
+                    Equipamentos</button>
+                </div>
+                <div className="menuLateralButtonContainer">
+                <button className="menuLateralCategoria2Button2">
+                    <img className="menuLateralButtonImg" src={escala} />
+                    Equipes e Escala</button>
+                </div>
+                <div className="menuLateralButtonContainer">
+                <button className="menuLateralCategoria2Button3">
+                    <img className="menuLateralButtonImg" src={estoque} />
+                    Estoque</button>
+                </div>
             </div>
-            <div>
+            <div className="menuLateralCategoriaContainer">
                 <p className="menuLateralCategoria3">Gestão</p>
-                <button className="menuLateralCategoria3Button1">Relatórios</button>
-                <button className="menuLateralCategoria3Button2">Administração</button>
+                <div className="menuLateralButtonContainer">
+                    <button className="menuLateralCategoria3Button1">
+                        <img className="menuLateralButtonImg" src={relatorio} />
+                        Relatórios</button>
+                </div>
+                <div className="menuLateralButtonContainer">
+                    <button className="menuLateralCategoria3Button2">
+                        <img className="menuLateralButtonImg" src={administracao} />
+                        Administração</button>
+                </div>
             </div>
         </section>
     </aside>
