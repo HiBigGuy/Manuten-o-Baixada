@@ -6,8 +6,11 @@ img {
     background-color: #f0f0f0;
     width: 100%;
     min-height: 72px;
+    max-height: 15vh;
     display: flex;
     justify-content: space-between;
+    font-size: 1.2rem;
+    border-bottom: 4px solid rgba(125, 148, 158, 0.548);
 }
 .menuSuperiorEsquerda {
     align-content: center;
@@ -54,3 +57,11 @@ img {
     height: 100%;
     width: 100%;
 } 
+
+.aba {
+    font-weight: bold;
+}
+
+.seta {
+    margin: 0px 10px;
+}

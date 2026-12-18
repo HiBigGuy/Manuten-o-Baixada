@@ -8,12 +8,13 @@ import escala from './src/escala.svg'
 import administracao from './src/administracao.svg'
 import estoque from './src/estoque.svg'
 import relatorio from './src/relatorio.svg'
-
+const [visivel, setVisivel] = useState(false);
 
 import './style.css'
 
 function NavegadorLateral() {
   return (
+    
     <aside className="menuLateral">
         <div className="menuLateralTopo">
             <div className="menuLateralLogo">
@@ -26,12 +27,14 @@ function NavegadorLateral() {
         </div>
 
         <section className="menuLateralMeio">
+            
             <div className="menuLateralCategoriaContainer">
                 <p className="menuLateralCategoria1">Principal</p>
                 <div className="menuLateralButtonContainer">
-                <button className="menuLateralCategoria1Button1">
+                <button className="menuLateralCategoria1Button1" onClick={() => setVisivel((anterior) => !anterior)}>
                     <img className="menuLateralButtonImg" src={estatisticas} />
                     Dashboard</button>
+
                 </div>
             
                 <div className="menuLateralButtonContainer">
